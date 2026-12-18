@@ -1,0 +1,6 @@
+{
+  "name": "Echo, Seismic Survey, Ultrasound Cleaner & Musical Sound Studio",
+  "description": "Interactive high-contrast scientific acoustics studio exploring sound reflection, echoes, well depth, 3D seismic exploration, ultrasonic cavitation cleaning, musical harmonics, and decibel sound pollution.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
